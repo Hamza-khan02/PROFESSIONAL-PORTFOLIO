@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hamza Ayub Khan · AI Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Hamza Ayub Khan, AI Full Stack Developer in Mumbai. Builds full-stack web apps, AI-powered tools and desktop automation with React, Next.js, Node.js, TypeScript and Python."
+    />
+    <meta name="author" content="Hamza Ayub Khan" />
+    <meta name="theme-color" content="#f6f5f1" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Hamza Ayub Khan · AI Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full-stack web apps, AI-powered tools and desktop automation. React, Next.js, Node.js, TypeScript, Python."
+    />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Apply the saved theme before first paint, so the page never flashes. -->
+    <script>
+      try {
+        var t = localStorage.getItem('theme')
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+        }
+        document.documentElement.dataset.theme = t
+        document.querySelector('meta[name="theme-color"]').content = t === 'dark' ? '#0e0e0d' : '#f6f5f1'
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="font-family: sans-serif; padding: 2rem">
+        Hamza Ayub Khan, AI Full Stack Developer. Email: hamzaayubkhan001@gmail.com ·
+        GitHub: github.com/Hamza-khan02
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
